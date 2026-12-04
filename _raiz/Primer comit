@@ -1,6 +1,0 @@
-Module Program
-    Sub Main()
-        Console.WriteLine("Hola, mundo")
-        Console.ReadKey() ' Espera a que presiones una tecla antes de cerrar la consola
-    End Sub
-End Module
